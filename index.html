@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SASTRI THE BRAND™ (2014) | VIP Cricket Tips</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Montserrat:wght@300;600;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #050709;
+            --accent-gold: #FFD700;
+            --neon-green: #00FF66;
+            --pure-white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: #ffffff;
+            overflow-x: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Ambient Background Glow */
+        .bg-glow {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 255, 102, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .main-card {
+            width: 100%;
+            max-width: 480px;
+            padding: 50px 25px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        /* Profile Branding */
+        .brand-logo-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 25px;
+        }
+
+        .brand-logo-container::after {
+            content: '';
+            position: absolute;
+            top: -8px; left: -8px; right: -8px; bottom: -8px;
+            border-radius: 50%;
+            border: 2px dashed var(--accent-gold);
+            animation: rotate 10s linear infinite;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--bg-color);
+            position: relative;
+            z-index: 2;
+        }
+
+        .brand-name {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 0.8rem;
+            color: var(--accent-gold);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-weight: 900;
+            font-size: 2.2rem;
+            line-height: 1.1;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .highlight {
+            color: var(--neon-green);
+            text-shadow: 0 0 20px rgba(0, 255, 102, 0.4);
+        }
+
+        .profit-badge {
+            background: rgba(0, 255, 102, 0.1);
+            color: var(--neon-green);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            display: inline-block;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 255, 102, 0.2);
+        }
+
+        /* CENTERED PREMIUM BUTTON */
+        .cta-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 40px 0;
+        }
+
+        .join-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            max-width: 350px;
+            background: linear-gradient(145deg, #ffffff, #e0e0e0);
+            color: #000000;
+            text-decoration: none;
+            padding: 22px 30px;
+            border-radius: 20px;
+            font-weight: 900;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            box-shadow: 0 15px 35px rgba(0, 255, 102, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: bounce 2s infinite;
+        }
+
+        .join-btn:hover {
+            transform: scale(1.05);
+            background: var(--neon-green);
+            box-shadow: 0 20px 50px rgba(0, 255, 102, 0.5);
+        }
+
+        /* Feature Icons */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .f-item {
+            font-size: 0.75rem;
+            color: #8a949d;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .f-icon {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        /* Animations */
+        @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @media (max-width: 400px) {
+            h1 { font-size: 1.8rem; }
+            .join-btn { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <div class="main-card">
+        <div class="brand-logo-container">
+            <img src="https://i.ibb.co/RkgFJpVL/profile.jpg" alt="SASTRI" class="profile-img">
+        </div>
+
+        <span class="brand-name">SASTRI THE BRAND™ (2014)🎩</span>
+        
+        <h1>90% ACCURACY <br><span class="highlight">VIP PREDICTIONS</span></h1>
+        
+        <div class="profit-badge">✅ DAILY PROFIT: ₹1.5L+ GUARANTEED 📈</div>
+
+        <p style="color: #8a949d; font-size: 0.95rem; line-height: 1.6;">
+            India's most trusted cricket advisor since 2014. Join the elite club and start winning today! 💰🔥
+        </p>
+
+        <div class="cta-wrapper">
+            <a href="https://t.me/+k9I40aUNhwc5N2Y1" class="join-btn">
+                🚀 JOIN VIP NOW 💎
+            </a>
+        </div>
+
+        <div class="features">
+            <div class="f-item">
+                <span class="f-icon">🏆</span>
+                <b>PRO TIPS</b>
+            </div>
+            <div class="f-item">
+                <span class="f-icon">⚡</span>
+                <b>FAST UPDATES</b>
+            </div>
+            <div class="f-item">
+                <span class="f-icon">🛡️</span>
+                <b>100% SAFE</b>
+            </div>
+        </div>
+
+        <p style="margin-top: 40px; font-size: 0.65rem; color: #444; letter-spacing: 2px; font-weight: 700;">
+            👑 THE KING OF CRICKET MARKET 👑
+        </p>
+    </div>
+
+</body>
+</html>
